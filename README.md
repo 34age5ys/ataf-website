@@ -20,3 +20,5 @@ facility when the total is odd, and on none when it is even.
 
 **No photo yet?** Use `<li class="plain"><span>Town, ST</span></li>`.
 Only use photos we own: no Google Earth or Google Maps pictures.
+
+Logo and icons: `logo.png`, `favicon.png`, `apple-touch-icon.png`, made from the April 2026 logo (lion and storage unit) in the company shared drive, folder Logo.
