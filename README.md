@@ -10,7 +10,7 @@ Everything here is public: no investor documents, wire details or private notes.
 
 ## Past projects
 Before and after photos are in `photos/projects/` (760 x 507). In `index.html`, copy a `pair` block in the "Past projects"
-section. Homes with finished photos only go in the "More homes we renovated" grid at the end. Show the town only, never the street address.
+section. Homes with finished photos only go in the "More homes we renovated" grid at the end. Show the town only, never the street address in the page text. Each home has a `deal` line: bought and sold date and price (from the Master tab of the property sheet) and its Zillow link.
 
 ## Remove a facility
 Delete its line and its photo, then update the counts.
