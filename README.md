@@ -18,5 +18,5 @@ Delete its line and its photo, then update the counts.
 `object-position` on a line sets which part of the photo shows. The line with `class="big"` is double width: use it on one
 facility when the total is odd, and on none when it is even.
 
-**No photo yet?** Use `<li class="plain"><span>Town, ST</span></li>`. Lexington is waiting for a real photo.
+**No photo yet?** Use `<li class="plain"><span>Town, ST</span></li>`.
 Only use photos we own: no Google Earth or Google Maps pictures.
