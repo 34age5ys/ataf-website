@@ -10,7 +10,7 @@ Everything here is public: no investor documents, wire details or private notes.
 
 ## Past projects
 Before and after photos are in `photos/projects/` (760 x 507). In `index.html`, copy a `pair` block in the "Past projects"
-section. Show the town only, never the street address.
+section. Homes with finished photos only go in the "More homes we renovated" grid at the end. Show the town only, never the street address.
 
 ## Remove a facility
 Delete its line and its photo, then update the counts.
