@@ -8,6 +8,10 @@ Everything here is public: no investor documents, wire details or private notes.
 2. In `index.html`, copy one facility line in the list and change the file name, the description and the town.
 3. Update the counts in the top paragraph (facilities, units, states).
 
+## Past projects
+Before and after photos are in `photos/projects/` (760 x 507). In `index.html`, copy a `pair` block in the "Past projects"
+section. Show the town only, never the street address.
+
 ## Remove a facility
 Delete its line and its photo, then update the counts.
 
